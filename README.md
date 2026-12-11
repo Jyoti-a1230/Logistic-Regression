@@ -2,7 +2,7 @@
 
 A visual, beginner-friendly walkthrough of logistic regression using the simplest possible data: **hours studied** vs **pass/fail** for 300 simulated students.
 
-Companion to the Medium article: **[add article link here]**
+Companion to the Medium article: https://medium.com/@adwanijyoti30/logistic-regression-in-6-pictures-35cbfcd88513
 
 ## What you will see
 
